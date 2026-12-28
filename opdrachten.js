@@ -156,6 +156,14 @@ const OPDRACHTEN = [
   },
 
   {
+    titel: 'Kunststoffen',
+    bestand: 'kunststoffen-havo.html',
+    onderwerp: 'Koolstofchemie',
+    klas: '5 havo',
+    omschrijving: 'Bouw zelf stukjes additie- en condensatiepolymeer, leid de monomeren af en verklaar waarom een kunststof smelt, veert of buigt. Met exitticket.'
+  },
+
+  {
     titel: 'Chemisch evenwicht',
     bestand: 'evenwichten.html',
     onderwerp: 'Evenwichten',
