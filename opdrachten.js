@@ -40,7 +40,7 @@ const OPDRACHTEN = [
     bestand: 'onderzoek-doen.html',
     onderwerp: 'Practicum en onderzoek',
     klas: '3 havo',
-    omschrijving: 'Leer de stappen van een onderzoek, houd handelingen, waarnemingen en conclusies uit elkaar en onderzoek drie witte poeders met hulp van een naslagboek. Met exitticket.'
+    omschrijving: 'Leer de stappen van een onderzoek, houd handelingen, waarnemingen en conclusies uit elkaar en zoek met proeven en een naslagboek uit wat een onbekend wit poeder is. Met exitticket.'
   },
 
   {
