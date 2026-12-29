@@ -132,9 +132,9 @@ const OPDRACHTEN = [
   },
 
   {
-    titel: 'Atoombindingen',
+    titel: 'Atoombinding',
     bestand: '',
-    onderwerp: 'Bindingen tussen deeltjes',
+    onderwerp: 'Moleculaire stoffen',
     klas: '4 havo'
   },
 
