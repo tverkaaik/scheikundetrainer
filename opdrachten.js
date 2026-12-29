@@ -167,13 +167,6 @@ const OPDRACHTEN = [
   },
 
   {
-    titel: 'Bindingen en oplosbaarheid',
-    bestand: '',
-    onderwerp: 'Moleculaire stoffen',
-    klas: '4 havo'
-  },
-
-  {
     titel: 'Naamgeving koolwaterstoffen 2',
     bestand: '',
     onderwerp: 'Koolstofchemie',
