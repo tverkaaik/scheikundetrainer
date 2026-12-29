@@ -104,6 +104,13 @@ const OPDRACHTEN = [
   },
 
   {
+    titel: 'Chromatografie',
+    bestand: '',
+    onderwerp: 'Analyse',
+    klas: '3 havo'
+  },
+
+  {
     titel: 'Naamgeving koolwaterstoffen 1',
     bestand: '',
     onderwerp: 'Koolstofchemie',
