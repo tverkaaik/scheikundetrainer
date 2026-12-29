@@ -132,6 +132,13 @@ const OPDRACHTEN = [
   },
 
   {
+    titel: 'Procent, ppm en ppb',
+    bestand: '',
+    onderwerp: 'Rekenen aan reacties',
+    klas: '4 havo'
+  },
+
+  {
     titel: 'Atoombinding',
     bestand: '',
     onderwerp: 'Moleculaire stoffen',
