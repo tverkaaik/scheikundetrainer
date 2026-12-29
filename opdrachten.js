@@ -505,7 +505,7 @@ const OPDRACHTEN = [
   {
     titel: 'Delfstoffen en metalen',
     bestand: '',
-    onderwerp: 'Metalen',
+    onderwerp: 'Onze aarde',
     klas: '4 mavo'
   },
 
