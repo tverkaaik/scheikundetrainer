@@ -1,14 +1,16 @@
 /* =====================================================================
    DE LIJST MET OPDRACHTEN  -  DIT BESTAND PAS JE ZELF AAN
    =====================================================================
-   Hier staan alleen opdrachten die af en gecontroleerd zijn. De werkversie met alle
-   opdrachten staat in de repository test.
+   Hier staan alle opdrachten die er komen. Alleen opdrachten die af en gecontroleerd zijn,
+   krijgen een bestand. Bij de andere staat bestand: '' en die tonen op de site ‘Binnenkort’.
+   De werkversie met alle opdrachten staat in de repository test.
 
    Een opdracht van test hierheen verplaatsen:
      1. Zet het HTML-bestand van de opdracht in dezelfde map als dit bestand.
         Heeft de opdracht vertalingen (taal/zh-naam.js en dergelijke), zet die dan in de map taal.
      2. Kopieer uit opdrachten.js van test het blok van de opdracht, van { tot en met },
-     3. Plak het hieronder tussen [ en ], onder het vorige blok.
+     3. Vervang daarmee hieronder het blok met dezelfde titel en klas.
+        Staat de opdracht er nog niet, plak het blok dan op de plek waar je hem wilt hebben.
 
    titel         de naam die leerlingen zien
    bestand       de precieze bestandsnaam, ook met dezelfde hoofdletters
@@ -30,5 +32,481 @@
    ===================================================================== */
 
 const OPDRACHTEN = [
+
+  {
+    titel: 'Veiligheid',
+    bestand: '',
+    onderwerp: 'Practicum en onderzoek',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Onderzoek doen',
+    bestand: '',
+    onderwerp: 'Practicum en onderzoek',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Soorten mengsels',
+    bestand: '',
+    onderwerp: 'Stoffen en mengsels',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Het periodiek systeem',
+    bestand: '',
+    onderwerp: 'Bouw van stoffen',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Atoombouw',
+    bestand: '',
+    onderwerp: 'Bouw van stoffen',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Reactievergelijkingen',
+    bestand: '',
+    onderwerp: 'Chemische reacties',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Rekenen met massaverhoudingen',
+    bestand: '',
+    onderwerp: 'Chemische reacties',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Verbrandingsreacties',
+    bestand: '',
+    onderwerp: 'Chemische reacties',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Ontledingsreacties',
+    bestand: '',
+    onderwerp: 'Chemische reacties',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Reagentia',
+    bestand: '',
+    onderwerp: 'Analyse',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'Naamgeving koolwaterstoffen 1',
+    bestand: '',
+    onderwerp: 'Koolstofchemie',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'De mol',
+    bestand: '',
+    onderwerp: 'Rekenen aan reacties',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Molverhouding',
+    bestand: '',
+    onderwerp: 'Rekenen aan reacties',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Bindingen en oplosbaarheid',
+    bestand: '',
+    onderwerp: 'Moleculaire stoffen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Naamgeving koolwaterstoffen 2',
+    bestand: '',
+    onderwerp: 'Koolstofchemie',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Reactie-energie',
+    bestand: '',
+    onderwerp: 'Reacties en energie',
+    klas: '5 havo'
+  },
+
+  {
+    titel: 'Reactiewarmte',
+    bestand: '',
+    onderwerp: 'Reacties en energie',
+    klas: '5 havo'
+  },
+
+  {
+    titel: 'Kraken',
+    bestand: '',
+    onderwerp: 'Koolstofchemie',
+    klas: '5 havo'
+  },
+
+  {
+    titel: 'Biochemie',
+    bestand: '',
+    onderwerp: 'Koolstofchemie',
+    klas: '5 havo'
+  },
+
+  {
+    titel: 'Kunststoffen',
+    bestand: '',
+    onderwerp: 'Koolstofchemie',
+    klas: '5 havo'
+  },
+
+  {
+    titel: 'Chemisch evenwicht',
+    bestand: '',
+    onderwerp: 'Evenwichten',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Formules en vergelijkingen van zouten',
+    bestand: '',
+    onderwerp: 'Zouten',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Molariteit van ionen in zoutoplossingen',
+    bestand: '',
+    onderwerp: 'Zouten',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Zuurgraad en pH',
+    bestand: '',
+    onderwerp: 'Zuren en basen',
+    klas: '3 havo'
+  },
+
+  {
+    titel: 'De pH-schaal',
+    bestand: '',
+    onderwerp: 'Zuren en basen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Zuren',
+    bestand: '',
+    onderwerp: 'Zuren en basen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Basen',
+    bestand: '',
+    onderwerp: 'Zuren en basen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Zuur-basereacties',
+    bestand: '',
+    onderwerp: 'Zuren en basen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Zuur-basetitraties',
+    bestand: '',
+    onderwerp: 'Zuren en basen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Redoxreacties',
+    bestand: '',
+    onderwerp: 'Redox',
+    klas: '5 havo'
+  },
+
+  {
+    titel: 'Reagentia',
+    bestand: '',
+    onderwerp: 'Analyse',
+    klas: '3 vwo'
+  },
+
+  {
+    titel: 'Zuur-basetitraties',
+    bestand: '',
+    onderwerp: 'Analyse',
+    klas: '5 vwo'
+  },
+
+  {
+    titel: 'Zouten',
+    bestand: '',
+    onderwerp: 'Zouten',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Kristalwater',
+    bestand: '',
+    onderwerp: 'Zouten',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Zoutoplossingen',
+    bestand: '',
+    onderwerp: 'Zouten',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Neerslagreacties',
+    bestand: '',
+    onderwerp: 'Zouten',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Naamgeving koolwaterstoffen',
+    bestand: '',
+    onderwerp: 'Koolstofchemie',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Evenwichten',
+    bestand: '',
+    onderwerp: 'Evenwichten',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Rekenen aan evenwichten',
+    bestand: '',
+    onderwerp: 'Evenwichten',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Evenwichten verstoren',
+    bestand: '',
+    onderwerp: 'Evenwichten',
+    klas: '4 vwo'
+  },
+
+  {
+    titel: 'Zuren en zure oplossingen',
+    bestand: '',
+    onderwerp: 'Zuren en Basen',
+    klas: '5 vwo'
+  },
+
+  {
+    titel: 'Basen en basische oplossingen',
+    bestand: '',
+    onderwerp: 'Zuren en Basen',
+    klas: '5 vwo'
+  },
+
+  {
+    titel: 'Rekenen aan pH',
+    bestand: '',
+    onderwerp: 'Zuren en Basen',
+    klas: '5 vwo'
+  },
+
+  {
+    titel: 'Zuur-basereacties',
+    bestand: '',
+    onderwerp: 'Zuren en Basen',
+    klas: '5 vwo'
+  },
+
+  {
+    titel: 'Stofeigenschappen',
+    bestand: '',
+    onderwerp: 'Stoffen en scheiden',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Fase-overgangen',
+    bestand: '',
+    onderwerp: 'Stoffen en scheiden',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Mengsels',
+    bestand: '',
+    onderwerp: 'Stoffen en scheiden',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Scheiden',
+    bestand: '',
+    onderwerp: 'Stoffen en scheiden',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Reactiesnelheid',
+    bestand: '',
+    onderwerp: 'Van grondstof naar product',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Rekenen met massaverhoudingen',
+    bestand: '',
+    onderwerp: 'Van grondstof naar product',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Blokschema’s',
+    bestand: '',
+    onderwerp: 'Van grondstof naar product',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Moleculen',
+    bestand: '',
+    onderwerp: 'Deeltjes en straling',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Atomen',
+    bestand: '',
+    onderwerp: 'Deeltjes en straling',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Straling',
+    bestand: '',
+    onderwerp: 'Deeltjes en straling',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Chemische reacties',
+    bestand: '',
+    onderwerp: 'Reacties en formules',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Molecuulformules',
+    bestand: '',
+    onderwerp: 'Reacties en formules',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Reactievergelijkingen',
+    bestand: '',
+    onderwerp: 'Reacties en formules',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Reagentia',
+    bestand: '',
+    onderwerp: 'Analyse',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Fossiele brandstoffen',
+    bestand: '',
+    onderwerp: 'Brandstoffen en kunststoffen',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Kunststoffen',
+    bestand: '',
+    onderwerp: 'Brandstoffen en kunststoffen',
+    klas: '3 mavo'
+  },
+
+  {
+    titel: 'Verbrandingsreacties',
+    bestand: '',
+    onderwerp: 'Verbrandingen',
+    klas: '4 mavo'
+  },
+
+  {
+    titel: 'Branden blussen',
+    bestand: '',
+    onderwerp: 'Verbrandingen',
+    klas: '4 mavo'
+  },
+
+  {
+    titel: 'Milieu-effecten',
+    bestand: '',
+    onderwerp: 'Verbrandingen',
+    klas: '4 mavo'
+  },
+
+  {
+    titel: 'Rekenen aan reacties',
+    bestand: '',
+    onderwerp: 'Rekenen aan hoeveelheden',
+    klas: '4 mavo'
+  },
+
+  {
+    titel: 'Water',
+    bestand: '',
+    onderwerp: 'Water',
+    klas: '4 mavo'
+  },
+
+  {
+    titel: 'Zouten',
+    bestand: '',
+    onderwerp: 'Zouten',
+    klas: '4 mavo'
+  },
+
+  {
+    titel: 'Zuren en basen',
+    bestand: '',
+    onderwerp: 'Zuren en basen',
+    klas: '4 mavo'
+  },
+
+  {
+    titel: 'Delfstoffen en metalen',
+    bestand: '',
+    onderwerp: 'Metalen',
+    klas: '4 mavo'
+  },
 
 ];
