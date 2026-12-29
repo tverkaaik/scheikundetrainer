@@ -139,6 +139,34 @@ const OPDRACHTEN = [
   },
 
   {
+    titel: 'Vanderwaalsbinding',
+    bestand: '',
+    onderwerp: 'Moleculaire stoffen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Polaire atoombinding',
+    bestand: '',
+    onderwerp: 'Moleculaire stoffen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Waterstofbruggen',
+    bestand: '',
+    onderwerp: 'Moleculaire stoffen',
+    klas: '4 havo'
+  },
+
+  {
+    titel: 'Oplosbaarheid',
+    bestand: '',
+    onderwerp: 'Moleculaire stoffen',
+    klas: '4 havo'
+  },
+
+  {
     titel: 'Bindingen en oplosbaarheid',
     bestand: '',
     onderwerp: 'Moleculaire stoffen',
