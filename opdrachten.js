@@ -509,4 +509,11 @@ const OPDRACHTEN = [
     klas: '4 mavo'
   },
 
+  {
+    titel: 'Waterzuivering',
+    bestand: '',
+    onderwerp: 'Onze aarde',
+    klas: '4 mavo'
+  },
+
 ];
